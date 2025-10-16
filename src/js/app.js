@@ -1,0 +1,36 @@
+const character = {
+  name: 'Лучник',
+  type: 'Bowman',
+  health: 50,
+  level: 3,
+  attack: 40,
+  defence: 10,
+  special: [
+    {
+      id: 8,
+      name: 'Двойной выстрел',
+      icon: 'http://...',
+      description: 'Двойной выстрел наносит двойной урон'
+    }, 
+    {
+      id: 9,
+      name: 'Нокаутирующий удар',
+      icon: 'http://...'
+      // <- обратите внимание, описание "засекречено"
+    }
+  ]	
+};
+
+export default function extractUserDetails({id, name, description, icon}) {  
+  if () {
+  for (let [key, value] of Object.entries(character)) {
+  return (`${key}:${value}`);
+}
+  }
+  else {
+    return ();
+  }; 
+}  
+  
+const result = extractUserDetails(character);  
+console.log(result); 
